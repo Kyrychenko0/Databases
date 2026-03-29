@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запити до БД</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <h1>Запити до бази даних</h1>
+    <p class="sub">Кириченко Олександр Миколайович ПП-21/1</p>
+
+    <div class="nav">
+      <a class="active" href="index.html">Запити</a>
+      <a href="tables.html">Всі таблиці</a>
+    </div>
+
+    <div class="info" id="info">
+      <strong id="infoTitle">Пояснення</strong>
+      <div id="infoBody"></div>
+    </div>
+
+    <div class="panel">
+      <label>Таблиця
+        <select id="tableSelect"></select>
+      </label>
+
+      <label>Дія
+        <select id="actionSelect">
+          <option value="select">select</option>
+          <option value="insert">insert</option>
+          <option value="update">update</option>
+        </select>
+      </label>
+
+      <button id="runBtn">Виконати</button>
+    </div>
+
+    <div id="status" class="status"></div>
+    <div id="tables"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
