@@ -67,6 +67,21 @@ h1 {
   align-items: end;
 }
 
+.panel.vertical {
+  grid-template-columns: 1fr;
+}
+
+.panel.narrow {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+#backToLogin,
+#regLink {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
 label {
   display: grid;
   gap: 6px;
@@ -107,6 +122,21 @@ button {
   font-size: 14px;
 }
 
+.status.error {
+  color: #b91c1c;
+}
+
+.status.success {
+  color: #15803d;
+}
+
+.field-error {
+  color: #b91c1c;
+  font-size: 12px;
+  min-height: 14px;
+  display: block;
+}
+
 .info {
   background: #fff;
   border: 1px solid var(--border);
@@ -130,6 +160,7 @@ table {
   width: 100%;
   border-collapse: collapse;
   font-size: 14px;
+  table-layout: fixed;
 }
 
 th,
@@ -137,4 +168,18 @@ td {
   padding: 6px 8px;
   border-bottom: 1px solid var(--border);
   text-align: left;
+}
+
+table input {
+  width: 100%;
+  min-width: 80px;
+  height: 32px;
+  font-size: 13px;
+}
+
+.row-save {
+  height: 32px;
+  padding: 6px 10px;
+  font-size: 13px;
+  width: 100%;
 }

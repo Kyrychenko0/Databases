@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вхід / Реєстрація</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <h1 id="authTitle">Вхід</h1>
+
+    <div class="panel vertical narrow" id="loginPanel">
+      <label>Логін
+        <input id="logUser">
+      </label>
+      <label>Пароль
+        <input id="logPass" type="password">
+      </label>
+      <button id="logBtn">Відправити</button>
+    </div>
+
+    <p id="regLink">Потрібна реєстрація? <a href="#" id="showReg">Зареєструватись...</a></p>
+
+    <div class="panel vertical narrow" id="regPanel" style="display:none;">
+      <label>Email
+        <input id="regEmail" type="email">
+        <small class="field-error" id="errEmail"></small>
+      </label>
+      <label>Ім'я (логін)
+        <input id="regUser">
+        <small class="field-error" id="errUser"></small>
+      </label>
+      <label>Пароль
+        <input id="regPass" type="password">
+        <small class="field-error" id="errPass"></small>
+      </label>
+      <button id="regBtn">Зареєструватись</button>
+    </div>
+
+    <p id="backToLogin" style="display:none;">Вже є акаунт? <a href="#" id="showLogin">Увійти...</a></p>
+
+    <div class="status" id="authStatus"></div>
+  </div>
+
+  <script src="login.js"></script>
+  <script src="registration.js"></script>
+</body>
+</html>
